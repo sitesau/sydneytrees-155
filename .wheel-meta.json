@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1097,
+  "structure": "umbrella",
+  "slug": "sydneytrees-155",
+  "project": "tree-services-sydney-quotes-explained-0419dfd53c67b7711ed85a5c3",
+  "parent_t1_ref": "sydneytrees-014",
+  "node_role": "buffer",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney quotes explained",
+  "intended_url": "https://aumedia.neocities.org/tree-services-sydney-quotes-explained-0419dfd53c67b7711ed85a5c3/",
+  "tier": "T2",
+  "writeback_nonce": "8897857ead559909",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/tree-services-sydney-014/",
+      "anchor": "Tree Services Sydney: A Practical Property Owner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
